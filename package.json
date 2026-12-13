@@ -22,6 +22,9 @@
     "sign-protocol": "bun scripts/sign-protocol/cli.ts",
     "drift": "bun scripts/ops/upstream-drift.ts"
   },
+  "overrides": {
+    "css-what": "8.1.0"
+  },
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",
     "@playwright/test": "1.65.2",

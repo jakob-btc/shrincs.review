@@ -7,6 +7,7 @@ export default defineConfig({
   site: (process.env.SITE_ORIGIN || "https://shrincs.review").replace(/\/+$/, ""),
   output: "static",
   trailingSlash: "ignore",
+  compressHTML: true, // Preserve spaces around inline elements with Astro 7.
   build: { format: "directory", inlineStylesheets: "never" },
   devToolbar: { enabled: false },
   // assetsInlineLimit 0 keeps every asset (and processed script) a separate same-origin file for CSP.
